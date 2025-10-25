@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Belajar Bijak Digital</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==== WARNA & DASAR ==== */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #a8c0ff, #fbc2eb);
+      color: #333;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ==== HEADER ==== */
+    header {
+      background: linear-gradient(135deg, #89f7fe, #66a6ff);
+      color: #fff;
+      text-align: center;
+      padding: 2.2em 1em 1.8em 1em;
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.3em;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin: 0.6em 0 1.2em 0;
+      font-weight: 300;
+      font-size: 1.1em;
+      color: #f1f9ff;
+    }
+
+    nav a {
+      color: #ffffff;
+      margin: 0 14px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffe0f7;
+    }
+
+    header img {
+      width: 100%;
+      max-height: 280px;
+      object-fit: cover;
+      border-radius: 20px;
+      margin-top: 18px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    /* ==== HERO ==== */
+    .hero {
+      background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+      text-align: center;
+      padding: 3em 1em;
+      border-radius: 25px;
+      margin: 2em auto;
+      max-width: 950px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .hero h2 {
+      color: #3845b3;
+      font-weight: 500;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* ==== SECTION ==== */
+    .content {
+      padding: 2.5em 1.5em;
+      background: linear-gradient(135deg, #ffffff, #f8f5ff);
+    }
+
+    .content.alt {
+      background: linear-gradient(135deg, #faf0ff, #e9f0ff);
+    }
+
+    .content h2 {
+      text-align: center;
+      color: #4a3dbb;
+      margin-bottom: 1em;
+      font-size: 1.8em;
+    }
+
+    .content p {
+      text-align: center;
+      max-width: 720px;
+      margin: auto;
+      color: #444;
+    }
+
+    /* ==== GAMBAR ==== */
+    .section-img, .small-img, .etika-img {
+      display: block;
+      margin: 25px auto;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 520px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    /* ==== CARD ==== */
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5em;
+      margin-top: 2em;
+    }
+
+    .card {
+      background: linear-gradient(145deg, #ffffff, #f3e7ff);
+      border-radius: 18px;
+      padding: 1em;
+      flex: 1 1 calc(200px);
+      max-width: 230px;
+      text-align: center;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 22px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      max-width: 110px;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      color: #5a4fcf;
+      margin: 0.4em 0;
+      font-size: 1.05em;
+    }
+
+    .card p {
+      color: #555;
+      font-size: 0.9em;
+    }
+
+    /* ==== BLOCKQUOTE ==== */
+    blockquote {
+      background: linear-gradient(135deg, #e6e9ff, #f9e6ff);
+      border-left: 6px solid #8372f2;
+      padding: 1.2em 1.5em;
+      font-style: italic;
+      color: #333;
+      margin: 2em auto 0 auto;
+      max-width: 700px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* ==== FOOTER ==== */
+    footer {
+      background: linear-gradient(135deg, #89f7fe, #66a6ff);
+      color: #fff;
+      text-align: center;
+      padding: 2em;
+      border-top-left-radius: 30px;
+      border-top-right-radius: 30px;
+      margin-top: 3em;
+      box-shadow: 0 -4px 12px rgba(0,0,0,0.1);
+    }
+
+    footer img {
+      width: 130px;
+      margin-bottom: 12px;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 0.9em;
+      font-weight: 300;
+    }
+
+    /* ==== LINK ==== */
+    a {
+      color: #6048e0;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    a:hover {
+      color: #b84ae0;
+    }
+
+    /* ==== RESPONSIF ==== */
+    @media (max-width: 768px) {
+      .cards {
+        flex-direction: column;
+        align-items: center;
+      }
+      .card {
+        width: 90%;
+        max-width: 300px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Belajar Bijak Digital</h1>
+    <p>Cerdas, Aman, dan Bertanggung Jawab di Dunia Digital</p>
+    <img src="etiks.jpg" alt="Ilustrasi dunia digital" />
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#etika">Etika Digital</a>
+      <a href="#keamanan">Keamanan</a>
+      <a href="#teknologi">Teknologi</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <h2>Belajar bijak digital membantu kita menjadi pengguna internet yang aman, nyaman, dan bermanfaat.</h2>
+    </section>
+
+    <section id="etika" class="content">
+      <h2>Etika Digital</h2>
+      <img src="etika.jpg" alt="Ilustrasi Etika Digital" class="etika-img" />
+      <p>Berperilaku di dunia digital sama pentingnya dengan di dunia nyata. Berikut nilai-nilai utama etika digital:</p>
+
+      <div class="cards">
+        <div class="card">
+          <img src="sopan.jpg" alt="Sopan" />
+          <h3>Sopan dan Santun</h3>
+          <p>Gunakan bahasa yang baik dan sopan saat berkomunikasi di media sosial.</p>
+        </div>
+        <div class="card">
+          <img src="privasi.jpg" alt="Privasi" />
+          <h3>Hormati Privasi</h3>
+          <p>Jangan bagikan data pribadi orang lain tanpa izin.</p>
+        </div>
+        <div class="card">
+          <img src="hoax.jpg" alt="Hoaks" />
+          <h3>Anti Hoaks</h3>
+          <p>Periksa kebenaran informasi sebelum menyebarkan ke publik.</p>
+        </div>
+        <div class="card">
+          <img src="digital.jpg.jpg" alt="Positif" />
+          <h3>Positif dan Produktif</h3>
+          <p>Sebarkan hal yang bermanfaat dan inspiratif di dunia digital.</p>
+        </div>
+      </div>
+
+      <blockquote>“Bijak bermedia sosial berarti menjaga martabat diri dan menghargai orang lain.”</blockquote>
+    </section>
+
+    <section id="keamanan" class="content alt">
+      <h2>Keamanan Online</h2>
+      <img src="keamanan.jpg" alt="Keamanan Online" class="small-img" />
+      <p>Lindungi dirimu di dunia digital dengan langkah-langkah berikut:</p>
+
+      <div class="cards">
+        <div class="card">
+          <img src="sandi.jpg" alt="Sandi Kuat" />
+          <h3>Kata Sandi Kuat</h3>
+          <p>Buat kata sandi unik dengan kombinasi huruf, angka, dan simbol.</p>
+        </div>
+        <div class="card">
+          <img src="verifikasi.jpg" alt="Verifikasi" />
+          <h3>Verifikasi Dua Langkah</h3>
+          <p>Aktifkan autentikasi dua langkah untuk keamanan ekstra.</p>
+        </div>
+        <div class="card">
+          <img src="tautan.jpg" alt="Phishing" />
+          <h3>Waspadai Tautan</h3>
+          <p>Jangan klik link mencurigakan yang dikirim oleh orang tak dikenal.</p>
+        </div>
+        <div class="card">
+          <img src="data pribadi.jpg" alt="Data Pribadi" />
+          <h3>Lindungi Data Pribadi</h3>
+          <p>Jangan sebarkan informasi sensitif di media publik.</p>
+        </div>
+      </div>
+
+      <blockquote>“Jejak digital bersifat permanen — pikirkan sebelum membagikan sesuatu.”</blockquote>
+    </section>
+
+    <section id="teknologi" class="content">
+      <h2>Pemanfaatan Teknologi</h2>
+      <p>Gunakan teknologi secara positif untuk meningkatkan pengetahuan dan kreativitasmu.</p>
+
+      <div class="cards">
+        <div class="card">
+          <img src="belajaronline.jpg" alt="Belajar Online" />
+          <h3>Belajar Online</h3>
+          <p>Manfaatkan platform pembelajaran seperti Ruangguru dan Coursera.</p>
+        </div>
+        <div class="card">
+          <img src="kreativitas.jpg" alt="Kreativitas Digital" />
+          <h3>Kreativitas Digital</h3>
+          <p>Gunakan Canva atau CapCut untuk membuat karya kreatif digital.</p>
+        </div>
+        <div class="card">
+          <img src="kolaborasi.jpg" alt="Kolaborasi Virtual" />
+          <h3>Kolaborasi Virtual</h3>
+          <p>Gunakan Zoom atau Notion untuk kerja sama online.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="content alt">
+      <h2>Kontak & Aksi Bijak Digital</h2>
+      <p>Ikuti gerakan “Bijak Digital” dan jadilah bagian dari masyarakat yang cerdas bermedia!</p>
+      <ul style="list-style:none; text-align:center; padding:0;">
+        <li>Email: <a href="mailto:info@bijakdigital.id">info@bijakdigital.id</a></li>
+        <li>Instagram: <a href="#">@bijakdigital.id</a></li>
+        <li>Alamat: Jl. Rahayu No. 45, Tasikmalaya</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <img src="logo-bijak-digital.png" alt="Logo Bijak Digital" />
+    <p>&copy; 2025 Belajar Bijak Digital | Literasi Digital untuk Semua</p>
+  </footer>
+</body>
+</html>
